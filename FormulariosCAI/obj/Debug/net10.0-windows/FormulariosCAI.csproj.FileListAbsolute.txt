@@ -1,0 +1,11 @@
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.frmCajero.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.frmOdontologo.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.frmRecepcionista.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.Form1.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.frmCoordinador.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.frmTecnico.resources
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.csproj.GenerateResource.cache
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.AssemblyInfoInputs.cache
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.AssemblyInfo.cs
+C:\Users\ferch\source\repos\FormulariosCAI\FormulariosCAI\obj\Debug\net10.0-windows\FormulariosCAI.csproj.CoreCompileInputs.cache
